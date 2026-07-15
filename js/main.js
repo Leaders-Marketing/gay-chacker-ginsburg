@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var NAV_BREAKPOINT = 1240;
+  var NAV_BREAKPOINT = 1280;
 
   var header = document.querySelector('.header');
   var topbar = document.querySelector('.header__topbar');
